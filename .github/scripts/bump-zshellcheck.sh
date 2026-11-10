@@ -4,7 +4,7 @@
 set -euo pipefail
 formula=Formula/zshellcheck.rb
 repo=afadesigns/zshellcheck
-latest=$(gh api repos/$repo/releases/latest --jq .tag_name)
+latest=$(curl -fsSL "https://api.github.com/repos/$repo/releases/latest" | jq -r .tag_name)
 latest=${latest#v}
 current=$(sed -nE 's|.*/releases/download/v([^/]+)/.*|\1|p' "$formula" | head -1)
 if [ "$latest" = "$current" ]; then

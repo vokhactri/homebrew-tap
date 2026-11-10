@@ -11,15 +11,18 @@ My personal Homebrew tap for macOS.
 ## Install
 
 ```sh
-brew tap vokhactri/tap
+brew tap vokhactri/tap https://git.trivk.dev/tri/homebrew-tap.git
 brew trust vokhactri/tap
 brew install vokhactri/tap/<name>
 ```
 
 Use `brew install --cask` for casks.
 
+The tap lives on git.trivk.dev, so `brew tap` needs the URL. Without it, Homebrew looks on GitHub,
+where the old copy is archived and no longer updated.
+
 ## Updates
 
-A GitHub Action checks for new upstream releases every two hours and commits the new version
-and sha256 values. If a release doesn't have its macOS files yet, the Action tries again on the
+A Gitea Actions workflow checks for new upstream releases every two hours and commits the new
+version and sha256 values. If a release doesn't have its macOS files yet, the Action tries again on the
 next run.

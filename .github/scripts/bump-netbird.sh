@@ -4,7 +4,7 @@
 set -euo pipefail
 cask=Casks/netbird-ui.rb
 formula=Formula/netbird.rb
-latest=$(gh api repos/netbirdio/netbird/releases/latest --jq .tag_name)
+latest=$(curl -fsSL https://api.github.com/repos/netbirdio/netbird/releases/latest | jq -r .tag_name)
 latest=${latest#v}
 current=$(sed -nE 's/^  version "([^"]+)"$/\1/p' "$cask")
 if [ "$latest" = "$current" ]; then

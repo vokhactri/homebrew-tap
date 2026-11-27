@@ -4,11 +4,11 @@ class Netbird < Formula
   license "BSD-3-Clause"
 
   if Hardware::CPU.arm?
-    url "https://github.com/netbirdio/netbird/releases/download/v0.83.2/netbird_0.83.2_darwin_arm64.tar.gz"
-    sha256 "0f927b6d75f5b7fc9fbae7450bc033810cee50f8cb0f243956e489514cbe4437"
+    url "https://github.com/netbirdio/netbird/releases/download/v0.84.0/netbird_0.84.0_darwin_arm64.tar.gz"
+    sha256 "35474a4cb7ff2295c6f6eee3494747c017f61f711b9db2c5c5d45fc649d63a05"
   else
-    url "https://github.com/netbirdio/netbird/releases/download/v0.83.2/netbird_0.83.2_darwin_amd64.tar.gz"
-    sha256 "f1aff3e3456a9bda166734417b214dae6531d1120b391f10eb1db27042a1ba19"
+    url "https://github.com/netbirdio/netbird/releases/download/v0.84.0/netbird_0.84.0_darwin_amd64.tar.gz"
+    sha256 "514e0b6f02c0d618ac73a87545a476d0436acf1ec3f426a42875124e6ff92064"
   end
 
   livecheck do

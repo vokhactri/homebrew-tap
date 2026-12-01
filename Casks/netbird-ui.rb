@@ -1,9 +1,9 @@
 cask "netbird-ui" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.84.0"
-  sha256 arm:   "6b220fb42a00a09c1172acda3f78f21030b8de98710ef576601b07f06e6dbaf5",
-         intel: "6bb58e314fa8aacee6ffab60621da1c185bfd3d82f9954ff105c7bc88516281b"
+  version "0.84.1"
+  sha256 arm:   "b6d55c70a10f8270dd7e9506368fac8119e6b0514c11aed43c6f458bf249c524",
+         intel: "deaed2ee338e0426cb3d51360e5faa8168f189f9a7190b4cf2eba23dd0668943"
 
   url "https://github.com/netbirdio/netbird/releases/download/v#{version}/netbird-ui_#{version}_darwin_#{arch}_signed.zip"
   name "Netbird UI"

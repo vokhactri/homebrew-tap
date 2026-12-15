@@ -19,13 +19,18 @@ jobs:
           mkdir -p "$RUNNER_TEMP/bumps"
 
       # Each script edits its own files and leaves committing to the last step, so every bump
-      # gets its own commit. The scripts ask api.github.com without a token: two requests per run
-      # is far below the 60 an hour GitHub allows per IP.
+      # gets its own commit. The scripts call api.github.com through gh with the job token.
+      # Unauthenticated calls share a 60-an-hour limit with every job on the same runner IP,
+      # and that limit is often spent before this job runs.
       - name: Bump netbird
         run: .github/scripts/bump-netbird.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Bump zshellcheck
         run: .github/scripts/bump-zshellcheck.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Commit and push
         run: |

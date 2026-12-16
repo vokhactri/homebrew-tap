@@ -4,11 +4,11 @@ class Zshellcheck < Formula
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://github.com/afadesigns/zshellcheck/releases/download/v1.8.0/zshellcheck_Darwin_arm64.tar.gz"
-    sha256 "180879dc1fcd106dda667efa070af3829a38b736c23df1a6e7d9a527787d4038"
+    url "https://github.com/afadesigns/zshellcheck/releases/download/v1.8.1/zshellcheck_Darwin_arm64.tar.gz"
+    sha256 "7a447618f30a86648c48a0ce36311bf4cfa691029ec7762c88eb01e3840cf692"
   else
-    url "https://github.com/afadesigns/zshellcheck/releases/download/v1.8.0/zshellcheck_Darwin_x86_64.tar.gz"
-    sha256 "d097a48e93b7a77f6e0ca3c72a4f6aef9c7330963117fe2b1f394f682a651f6e"
+    url "https://github.com/afadesigns/zshellcheck/releases/download/v1.8.1/zshellcheck_Darwin_x86_64.tar.gz"
+    sha256 "08e55a1f59926c21af99942104073b54a5950d42fe2bc6b0884fa0d3b61648e9"
   end
 
   livecheck do

@@ -4,8 +4,6 @@ My personal Homebrew tap for macOS.
 
 | Package | Type | Description |
 | --- | --- | --- |
-| [`netbird`](https://github.com/netbirdio/netbird) | formula | NetBird CLI and daemon |
-| [`netbird-ui`](https://github.com/netbirdio/netbird) | cask | NetBird menu bar app |
 | [`zshellcheck`](https://github.com/afadesigns/zshellcheck) | formula | Linter for Zsh scripts |
 
 ## Install
@@ -15,8 +13,6 @@ brew tap vokhactri/tap
 brew trust vokhactri/tap
 brew install vokhactri/tap/<name>
 ```
-
-Use `brew install --cask` for casks.
 
 ## Updates
 
